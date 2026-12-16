@@ -1,0 +1,2 @@
+# Linha do crontab do root no LXC (crontab -e):
+0 6,18 * * * /root/scripts/school_calendar/run_sync.sh

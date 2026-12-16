@@ -1,0 +1,14 @@
+# credenciais e tokens — nunca versionar
+var.env
+*.env
+google_credentials.json
+google_token.json
+google_token.json.bak
+somtoday_token.json
+# gerados
+.venv/
+__pycache__/
+*.pyc
+sync.log
+raw.json
+afspraken.json
